@@ -1,4 +1,4 @@
-`jaguar_serializer` need a configuration file to know wheres are your models and serializers.
+`jaguar_serializer` needs a configuration file to know where the serializers are.
 A file named `serializer.yaml` is needed at the root path of you project and it should contains path to you file like this:
 
 ```yaml
