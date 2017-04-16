@@ -2,5 +2,7 @@ Jaguar Serializer use `source_gen` and `build` packages to generate clean Serial
 
 - [Installation](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Installation)
 - [Configuration](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Configuration)
+- [Create Serializer](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Create-Serializer)
 - [Build and Watch](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Build-and-Watch)
+- [Use Type Info](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Use-Type-Info)
 
