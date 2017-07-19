@@ -6,3 +6,5 @@ serializers:
 - lib/model/user.dart
 - test/user_test.dart
 ```
+
+If no files are provided, jaguar_serializer will take all dart files under lib, bin, example and test folders.
