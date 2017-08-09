@@ -29,5 +29,5 @@ If you are using a repository you can configure it.
 
 ```dart
 final repo = new JsonRepo(withType: true, typeKey: "my_type_info_key");
-`repo.serialize(data);`
+repo.serialize(data);
 ```
