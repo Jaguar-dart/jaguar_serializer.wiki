@@ -27,26 +27,51 @@ class AddressSerializer extends Serializer<Address> with _$AddressSerializer {
 # Rename fields
 
 ## Encode/Decode
-Use the `EnDecodeField` annotation to decode and encode using you own key
+Use the `EnDecode` to decode and encode using you own key
 
 ```dart
-@EnDecodeField(#zipcode, asAndFrom: 'zip')
+@GenSerializer(
+  fields: const {
+    'zipcode': const EnDecode('zip')
+  }
+)
 class AddressSerializer extends Serializer<Address> with _$AddressSerializer {
 ```
 
 ## Encode
-Use the `EncodeField` annotation to use you own key only during encoding
+Use the `EncodeOnly` to use you own key only during encoding
 
 ```dart
-@EncodeField(#zipcode, as: 'zip')
+@GenSerializer(
+  fields: const {
+    'zipcode': const EncodeOnly('zip')
+  }
+)
 class AddressSerializer extends Serializer<Address> with _$AddressSerializer {
 ```
 
 ## Decode
-Use the `DecodeField` annotation to use you own key only during encoding
+Use the `DecodeOnly` to use you own key only during encoding
 
 ```dart
-@DecodeField(#zipcode, from: 'zip')
+@GenSerializer(
+  fields: const {
+    'zipcode': const DecodeOnly('zip')
+  }
+)
+class AddressSerializer extends Serializer<Address> with _$AddressSerializer {
+```
+
+## Ignore
+Use the `ignore` parameters list or `Ignore` class to ignore a field.
+
+```dart
+@GenSerializer(
+  ignore: const [ 'ignore' ],
+  fields: const {
+    'zipcode': const Ignore()
+  }
+)
 class AddressSerializer extends Serializer<Address> with _$AddressSerializer {
 ```
 
@@ -57,9 +82,7 @@ If you need to process a field to convert it manually, for example a `DateTime` 
 ```dart
 @DefineFieldProcessor()
 class DateTimeProcessorIso implements FieldProcessor<DateTime, String> {
-  final Symbol field;
-
-  const DateTimeProcessorIso(this.field);
+  const DateTimeProcessorIso();
 
   DateTime deserialize(String input) {
     return DateTime.parse(input);
@@ -74,8 +97,11 @@ class DateTimeProcessorIso implements FieldProcessor<DateTime, String> {
 Then use it on your `Serializer` declaration by providing the symbol of the field you want to process
 
 ```dart
-@GenSerializer()
-@DateTimeProcessorIso(#birthday)
+@GenSerializer(
+  processors: const {
+    'birthday': const DateTimeProcessorIso()
+  }
+)
 class UserSerializer extends Serializer<User> {
 ...
 ```
@@ -92,11 +118,14 @@ class User {
 }
 ```
 
-Declare the `UserSerializer` class and use the `ProvideSerializer` annotation to provide a serializer for the `Address` class.
+Declare the `UserSerializer` class and provide the serializer to the `Address` class.
 
 ```dart
-@GenSerializer()
-@ProvideSerializer(Address, AddressSerializer)
+@GenSerializer(
+  serializers: const [
+    AddressSerializer
+  ]
+)
 class UserSerializer extends Serializer<User> with _$UserSerializer {
   User createModel() => new User();
 }
