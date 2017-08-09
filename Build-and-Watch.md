@@ -6,7 +6,7 @@ Use the `serializer` executable to generate your Serializer
 
 or
 
-`pub run jaguar_serializer:serializer build`
+`pub run jaguar_serializer_cli:serializer build`
 
 ## Watch 
 
@@ -14,11 +14,11 @@ or
 
 or
 
-`pub run jaguar_serializer:serializer watch`
+`pub run jaguar_serializer_cli:serializer watch`
 
 ## Custom Script
 
-You can create your custom script by importing `package:jaguar_serializer/generator.dart` and by using:
+You can create your custom script by importing `package:jaguar_serializer_cli/generator.dart` and by using:
   - watch()
   - build()
   - SerializerGenerator
