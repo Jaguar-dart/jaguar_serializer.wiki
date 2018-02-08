@@ -77,10 +77,9 @@ class AddressSerializer extends Serializer<Address> with _$AddressSerializer {
 
 # Field Processor
 
-If you need to process a field to convert it manually, for example a `DateTime` to an iso8601 `String`, use the `DefineFieldProcessor` annotation and implement `FieldProcessor`
+If you need to process a field to convert it manually, for example a `DateTime` to an iso8601 `String`, implement `FieldProcessor`
 
 ```dart
-@DefineFieldProcessor()
 class DateTimeProcessorIso implements FieldProcessor<DateTime, String> {
   const DateTimeProcessorIso();
 
@@ -98,8 +97,8 @@ Then use it on your `Serializer` declaration by providing the symbol of the fiel
 
 ```dart
 @GenSerializer(
-  processors: const {
-    'birthday': const DateTimeProcessorIso()
+  fields: const {
+    'birthday': const EnDecode(processor: const DateTimeProcessorIso())
   }
 )
 class UserSerializer extends Serializer<User> {
