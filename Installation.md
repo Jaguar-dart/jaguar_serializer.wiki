@@ -1,10 +1,17 @@
-We provide an executable to help you generate your serializers, you can install it via `pub`.
-
-`pub global activate jaguar_serializer_cli`
-
-then you can add the package to you project
+Add jaguar and build_runner to your dependencies
 
 ```yaml
+#pubspec.yaml
 dependencies:
-    jaguar_serializer: <last-version>
+  jaguar_serializer: ^1.0.0-dev1
+
+dev_dependencies:
+  build_runner: ^0.8.0
+  jaguar_serializer_cli: ^1.0.0-dev1
 ```
+
+run it
+
+`pub run build_runner build`
+
+[More Infos](https://github.com/dart-lang/build)
