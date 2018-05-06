@@ -1,5 +1,3 @@
-# Jaguar Serializer
-
 ## Getting Started
 
 - [Installation](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Installation)
