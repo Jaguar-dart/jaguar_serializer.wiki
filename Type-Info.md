@@ -22,5 +22,13 @@ You can change the name used for your class
 ## Usage
 
 ### Directly on serializer
-`serializer.serialize(data, typeKey: "my_type_info_key", withType: true);`
+```dart
+serializer.serialize(data, typeKey: "my_type_info_key", withType: true);`
+
+// will produce
+// {
+//   "my_type_info_key": "MyUser",
+//   ...
+// }
+```
 
