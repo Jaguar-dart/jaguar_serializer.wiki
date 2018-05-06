@@ -1,24 +1,21 @@
-Use `build_runner` to generate your serializer (see [install](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Install))
+Use `build_runner` to generate your serializer (see [install](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Installation))
 
 ## Build
 
-`serializer build`
+```
+pub run build_runner build
 
-or
-
-`pub run jaguar_serializer_cli:serializer build`
+# flutter
+flutter packages pub run build_runner build
+```
 
 ## Watch 
 
-`serializer watch`
+Automatically rebuild when editing 
 
-or
+```
+pub run build_runner watch
 
-`pub run jaguar_serializer_cli:serializer watch`
-
-## Custom Script
-
-You can create your custom script by importing `package:jaguar_serializer_cli/generator.dart` and by using:
-  - watch()
-  - build()
-  - SerializerGenerator
+# flutter
+flutter packages pub run build_runner watch
+```
