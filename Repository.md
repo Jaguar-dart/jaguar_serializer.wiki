@@ -1,4 +1,4 @@
-`jaguar_serializer` provide 2 builtins `SerializerRepo`, `JsonRepo` and `YamlRepo`
+`jaguar_serializer` provide a builtin Repository: `JsonRepo`.
 
 A Repository is used to store `Serializer` and apply a specific encoding on top of them, that way you can centralize all your `Serializer` in one class.
 
@@ -28,10 +28,14 @@ SerializerRepo repo = new JsonRepo(typeKey: 'my_type_info_key')
 ```dart
 
 class JsonRepo extends SerializerRepo {
-  JsonRepo() : super();
+  JsonRepo({List<Serializer> serializers,
+      String typeKey: defaultTypeInfoKey,
+      bool withType}) : super(serializers: serializers, typeKey: typeKey, withType: withType);
 
+  @override
   dynamic encode(dynamic object) => JSON.encode(object);
 
+  @override
   dynamic decode(dynamic object) => JSON.decode(object);
 }
 ```
