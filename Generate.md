@@ -1,4 +1,4 @@
-Use `build_runner` to generate your serializer (see [install](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Install)
+Use `build_runner` to generate your serializer (see [install](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Install))
 
 ## Build
 
