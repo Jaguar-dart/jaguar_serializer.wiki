@@ -24,10 +24,3 @@ You can change the name used for your class
 ### Directly on serializer
 `serializer.serialize(data, typeKey: "my_type_info_key", withType: true);`
 
-### Repository
-If you are using a repository you can configure it.
-
-```dart
-final repo = new JsonRepo(withType: true, typeKey: "my_type_info_key");
-repo.serialize(data);
-```
