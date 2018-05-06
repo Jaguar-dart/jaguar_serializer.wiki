@@ -16,11 +16,10 @@ _address.dart_
 ```dart
 import 'package:jaguar_serializer/serializer.dart';
 
-part 'address.g.dart';
+part 'address.jser.dart';
 
 @GenSerializer()
 class AddressSerializer extends Serializer<Address> with _$AddressSerializer {
-  Address createModel() => new Address();
 }
 ```
 
@@ -126,6 +125,5 @@ Declare the `UserSerializer` class and provide the serializer to the `Address` c
   ]
 )
 class UserSerializer extends Serializer<User> with _$UserSerializer {
-  User createModel() => new User();
 }
 ```
