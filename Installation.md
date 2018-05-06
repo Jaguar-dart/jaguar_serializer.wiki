@@ -14,4 +14,4 @@ run it
 
 `pub run build_runner build`
 
-[More Infos](https://github.com/dart-lang/build)
+More infos about [Build](https://github.com/dart-lang/build)
