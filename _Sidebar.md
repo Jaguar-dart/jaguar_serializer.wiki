@@ -13,4 +13,4 @@
 ## Repository
 
 - [Type info]
-- [Repository]
+- [Repository](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Repository)
