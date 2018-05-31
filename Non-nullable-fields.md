@@ -23,6 +23,8 @@ If `age` is **configured** to be **non-nullable**, the above code would print:
 
 Notice how the non-nullable field `age` is skipped when its value is `null`.
 
+# Configure a field as non-nullable
+
 All fields are nullable by default.
 
 {{ TODO msg="How to make a field non-nullable" }}
