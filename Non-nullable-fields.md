@@ -1,4 +1,4 @@
-A non-nullable field shall be excluded during **serialization**, if its value is null.
+A non-nullable field shall be excluded during **serialization**, if its value is `null`.
 
 Consider this example model:
 
