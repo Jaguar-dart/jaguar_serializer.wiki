@@ -10,7 +10,7 @@ class Player {
   Player({this.name, this.age});
 }
 
-playerSerializer.to(Player(name: 'Lejard'));
+playerSerializer.toMap(Player(name: 'Lejard'));
 ```
 
 If field `age` is **nullable**, the above code would print:
