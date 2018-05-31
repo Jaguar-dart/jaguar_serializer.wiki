@@ -16,7 +16,7 @@ If field `age` is **nullable**, the above code would print:
 
 > {name: Lejard, age: null}
 
-If `age` is **configured** to be **nullable**, the above code would print:
+If `age` is **configured** to be **non-nullable**, the above code would print:
 
 > {name: Lejard}
 
