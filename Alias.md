@@ -1,1 +1,24 @@
-{{ TODO }}
+`Field` configuration property of `GenSerializer` allows aliasing serialization and deserialization of keys separately using `encodeTo` and `decodeFrom` proeprties.
+
+Lets dig into an example. Suppose this is our model:
+
+```
+class User {
+  String name;
+  int age;
+}
+```
+
+We would like to alias `name` as `Name`:
+
+```
+@GenSerializer(
+  fields: {
+    'name': Alias('Name'),
+  }
+)
+class UserJsonSerializer extends Serializer<User> with _$UserJsonSerializer {
+}
+```
+
+Not: `Alias` is just a syntactic sugar of `Field` to make aliasing easier.
