@@ -10,7 +10,7 @@ dev_dependencies:
   jaguar_serializer_cli: ^1.0.0-dev1
 ```
 
-run it
+Generate the serializers:
 
 `pub run build_runner build`
 
