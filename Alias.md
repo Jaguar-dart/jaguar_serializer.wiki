@@ -17,7 +17,7 @@ We would like to alias `name` as `Name`:
     'name': Alias('Name'),
   }
 )
-class UserJsonSerializer extends Serializer<User> with _$UserJsonSerializer {
+class UserSerializer extends Serializer<User> with _$UserSerializer {
 }
 ```
 
@@ -35,7 +35,7 @@ class User {
 }
 
 @GenSerializer()
-class UserJsonSerializer extends Serializer<User> with _$UserJsonSerializer {
+class UserSerializer extends Serializer<User> with _$UserSerializer {
 }
 ```
 
