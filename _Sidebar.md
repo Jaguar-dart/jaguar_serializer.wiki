@@ -14,7 +14,7 @@
 + [Non-nullable fields]
 + [Default value]
 + [Name formatter]
-- [Processors]
++ [Processors]
 
 ## Repository
 
