@@ -9,7 +9,7 @@
 
 + [Alias](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Alias)
 + [Immutable fields](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Immutable-fields)
-+ [Embedded object]
++ [Embedded object](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Embedded-object)
 + [Dynamic fields]
 + [Non-nullable fields]
 + [Default value]
