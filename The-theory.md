@@ -23,11 +23,11 @@ class User {
 Declare `UserSerializer` as a `Serializer` of the model `User`.
 
 ```
-class UserSerializer extends Serializer<User> with _$UserJsonSerializer {
+class UserSerializer extends Serializer<User> with _$UserSerializer {
 }
 ```
 
-`jaguar_serializer` will generate the logic to serialize `User` in class `_$UserJsonSerializer`. This has to be mixed-in to the serializer `UserSerializer`.
+`jaguar_serializer` will generate the logic to serialize `User` in class `_$UserSerializer`. This has to be mixed-in to the serializer `UserSerializer`.
 
 ## Configuration
 
