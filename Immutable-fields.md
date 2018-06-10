@@ -1,4 +1,4 @@
-Jaguar automatically detects and handles immutable fields such as `name` and `age` in the following example:
+Jaguar automatically detects and handles immutable fields such as `name`, `age` and `nationality` in the following example:
 
 ```dart
 class User {
