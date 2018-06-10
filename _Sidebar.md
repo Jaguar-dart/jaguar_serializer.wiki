@@ -15,6 +15,7 @@
 + [Default value]
 + [Name formatter]
 + [Processors]
++ [Nested Map/List fields]
 
 ## Repository
 
