@@ -1,4 +1,4 @@
-`Field` configuration property of `GenSerializer` allows aliasing serialization and deserialization of keys separately using `encodeTo` and `decodeFrom` proeprties.
+`Field` configuration property of `GenSerializer` allows aliasing serialization and deserialization of keys separately using `encodeTo` and `decodeFrom` proeprties. Alternatively, `Alias` syntactic sugar can be used to alias both serialization and deserialization keys to same value.
 
 Lets dig into an example. Suppose this is our model:
 
