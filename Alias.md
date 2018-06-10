@@ -22,3 +22,20 @@ class UserJsonSerializer extends Serializer<User> with _$UserJsonSerializer {
 ```
 
 Not: `Alias` is just a syntactic sugar of `Field` to make aliasing easier.
+
+## Alternative
+
+One can directly declare `Alias` on the model's field:
+
+```
+class User {
+  @Alias('Name')
+  String name;
+  int age;
+}
+
+@GenSerializer()
+class UserJsonSerializer extends Serializer<User> with _$UserJsonSerializer {
+}
+```
+
