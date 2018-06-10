@@ -4,8 +4,11 @@ Use `build_runner` to generate your serializer (see [install](https://github.com
 
 ```
 pub run build_runner build
+```
 
-# flutter
+### For flutter
+
+```
 flutter packages pub run build_runner build
 ```
 
