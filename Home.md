@@ -1,2 +1,1 @@
-Jaguar Serializer use `source_gen` and `build` packages to generate clean Serializer/Deserializer of an object.
-
+Jaguar Serializer use `source_gen` and `build` packages to generate clean Serializer/Deserializer for an object. It works across all platforms (Browser, CLI, Flutter, etc). It aims to be intuitive and flexible.
