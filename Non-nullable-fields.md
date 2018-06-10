@@ -1,5 +1,5 @@
 # What is non-nullability?
-A non-nullable field shall be excluded during **serialization**, if its value is `null`.
+During **serialization**, the non-nullable field shall be excluded if its value is `null`. During **deserialization**, the non-nullable field shall be either set to requested default value or not altered at all if its value is `null`.
 
 Consider this example model:
 
