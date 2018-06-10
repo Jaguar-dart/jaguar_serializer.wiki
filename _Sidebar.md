@@ -7,7 +7,7 @@
 
 ## Basics
 
-+ [Alias]
++ [Alias](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Alias)
 + [Immutable fields]
 + [Embedded object]
 + [Dynamic fields]
