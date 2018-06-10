@@ -1,6 +1,6 @@
 In this example, object `Address` is embedded in the object `Person`:
 
-```
+```dart
 class Address {
   String street;
   String city;
@@ -14,7 +14,7 @@ class Person {
 
 Given the following serializers, Jaguar automatically detects that `AddressSerializer` serializer field `address` in `Person`.
 
-```
+```dart
 @GenSerializer()
 class AddressSerializer extends Serializer<Address> with _$AddressSerializer {
 }
@@ -30,7 +30,7 @@ Note that `AddressSerializer` must visible in the current scope (either declared
 
 But what if there are multiple seralizers that serialize `Address`. Lets say, `AddressSerializer1` and `AddressSerializer2`. Use `serializers` configuration property of `GenSerializer` to explicitly specify which serializer to use.
 
-```
+```dart
 @GenSerializer(
   'serializers': [AddressSerializer2],
 )
