@@ -18,7 +18,7 @@ Declare a Serializer for your model:
 
 ```dart
 @GenSerializer()
-class UserJsonSerializer extends Serializer<User> with _$UserJsonSerializer {
+class UserSerializer extends Serializer<User> with _$UserJsonSerializer {
 }
 ```
 
