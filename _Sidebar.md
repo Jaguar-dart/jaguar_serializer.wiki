@@ -1,15 +1,20 @@
 ## Getting Started
 
-- [Installation](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Installation)
-- [First Serializer](https://github.com/Jaguar-dart/jaguar_serializer/wiki/First-Serializer)
-- [Generate](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Generate)
++ [Installation](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Installation)
++ [First Serializer](https://github.com/Jaguar-dart/jaguar_serializer/wiki/First-Serializer)
++ [Generate](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Generate)
 
-## Configuration
+## Basics
 
++ [Alias]
++ [Immutable fields]
++ [Embedded object]
++ [Dynamic fields]
++ [Non-nullable fields]
++ [Default value]
++ [Name formatter]
 - [Processors]
-- [Nullable and default values]
-- [Field Format]
 
 ## Repository
 
-- [Repository](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Repository)
++ [Repository](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Repository)
