@@ -6,7 +6,7 @@ dependencies:
   jaguar_serializer:
 
 dev_dependencies:
-  build_runner: ^0.8.0
+  build_runner:
   jaguar_serializer_cli:
 ```
 
