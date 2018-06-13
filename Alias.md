@@ -23,7 +23,7 @@ class UserSerializer extends Serializer<User> with _$UserSerializer {
 
 Not: `Alias` is just a syntactic sugar of `Field` to make aliasing easier.
 
-## Alternative
+## Alternative -> need version 2.1.2 or above
 
 One can directly declare `Alias` on the model's field:
 
