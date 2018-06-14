@@ -13,7 +13,7 @@
   + [Embedded object](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Embedded-objects)
   + [Processors]
 + [Non-nullable fields]
-+ [Default values](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Default-values)
+  + [Default values](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Default-values)
 + [Name formatter]
 + [Nested Map/List fields]
 + [Dynamic fields]
