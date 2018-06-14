@@ -37,3 +37,7 @@ class LeafSerializer extends Serializer<Leaf> with _$LeafSerializer {}
 class NestedListSerializer extends Serializer<NestedList>
     with _$NestedListSerializer {}
 ```
+
+## Conifugre Processor/Serializer for objects deeply nested in List
+
+Notice how Jaguar uses `FieldProcessor` configured through `processor` and `Serializer` auto-detected or configured through `serializers`. Pretty convenient, eh?
