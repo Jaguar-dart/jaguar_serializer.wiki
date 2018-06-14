@@ -15,6 +15,7 @@
   + [Nested Lists](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Nested-Lists)
   + [Nested Map]
   + [DateTime & Duration]
+  + [Set]
 + [Non-nullable fields]
   + [Default values](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Default-values)
 + [Name formatter]
