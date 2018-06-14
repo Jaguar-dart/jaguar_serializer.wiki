@@ -27,15 +27,6 @@ class NestedList {
 
   NestedList({this.strings, this.dates, this.leafs});
 
-  bool operator ==(other) {
-    if (other is NestedList) {
-      return new DeepCollectionEquality().equals(strings, other.strings) &&
-          new DeepCollectionEquality().equals(dates, other.dates) &&
-          new DeepCollectionEquality().equals(leafs, other.leafs);
-    }
-    return false;
-  }
-
   int get hashCode => 0;
 }
 
