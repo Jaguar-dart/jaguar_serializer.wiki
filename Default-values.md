@@ -18,6 +18,8 @@ class UserSerializer extends Serializer<User> with _$UserSerializer {
 }
 ```
 
+Note, how the below deserialization results in usage of default values for `name` and `age` fields.
+
 ```
 UserSerializer.fromMap({}) // => Player(name: 'Messi', age: 30)
 ```
