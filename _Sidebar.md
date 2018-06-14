@@ -9,7 +9,7 @@
 
 + [Alias](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Alias)
 + [Immutable fields](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Immutable-fields)
-+ [Non trivial field types]  
++ [Non trivial fields]  
   + [Embedded object](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Embedded-objects)
   + [Processors]
   + [Nested Lists](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Nested-Lists)
