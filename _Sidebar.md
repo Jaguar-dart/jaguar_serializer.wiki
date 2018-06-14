@@ -14,8 +14,7 @@
   + [Processors]
   + [Nested Lists](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Nested-Lists)
   + [Nested Map]
-  + [DateTime]
-  + [Duration]
+  + [DateTime & Duration]
 + [Non-nullable fields]
   + [Default values](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Default-values)
 + [Name formatter]
