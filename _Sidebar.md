@@ -16,7 +16,7 @@
   + [Nested Map](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Nested-Maps)
   + [DateTime & Duration](https://github.com/Jaguar-dart/jaguar_serializer/wiki/DateTime-and-Duration)
   + [Set](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Sets)
-+ [Non-nullable fields]
++ [Non-nullable fields](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Non-trivial-fields)
   + [Default values](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Default-values)
 + [Name formatter](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Name-formatter)
 + [Dynamic fields](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Dynamic-fields)
