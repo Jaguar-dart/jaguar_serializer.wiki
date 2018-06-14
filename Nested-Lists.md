@@ -1,6 +1,6 @@
 Jaguar handles nested Lists out-of-the-box.
 
-```
+```dart
 /// A serialized model used in [NestedList] and [NestedMap]
 class Leaf {
   String color;
