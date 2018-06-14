@@ -9,17 +9,17 @@
 
 + [Alias](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Alias)
 + [Immutable fields](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Immutable-fields)
-+ [Non trivial fields]  
++ [Non trivial fields](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Non-trivial-fields)  
   + [Embedded object](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Embedded-objects)
-  + [Processors]
+  + [Field processors](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Field-processors)
   + [Nested Lists](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Nested-Lists)
-  + [Nested Map]
-  + [DateTime & Duration]
-  + [Set]
+  + [Nested Map](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Nested-Maps)
+  + [DateTime & Duration](https://github.com/Jaguar-dart/jaguar_serializer/wiki/DateTime-and-Duration)
+  + [Set](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Sets)
 + [Non-nullable fields]
   + [Default values](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Default-values)
-+ [Name formatter]
-+ [Dynamic fields]
++ [Name formatter](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Name-formatter)
++ [Dynamic fields](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Dynamic-fields)
 
 ## Repository
 
