@@ -12,10 +12,13 @@
 + [Non trivial field types]  
   + [Embedded object](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Embedded-objects)
   + [Processors]
+  + [Nested Lists](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Nested-Lists)
+  + [Nested Map]
+  + [DateTime]
+  + [Duration]
 + [Non-nullable fields]
   + [Default values](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Default-values)
 + [Name formatter]
-+ [Nested Map/List fields]
 + [Dynamic fields]
 
 ## Repository
