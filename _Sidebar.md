@@ -7,6 +7,7 @@
 
 ## Basics
 
++ [Basics](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Basics)
 + [Alias](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Alias)
 + [Immutable fields](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Immutable-fields)
 + [Non trivial fields](https://github.com/Jaguar-dart/jaguar_serializer/wiki/Non-trivial-fields)  
