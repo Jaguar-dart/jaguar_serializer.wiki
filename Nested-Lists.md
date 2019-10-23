@@ -30,10 +30,23 @@ class NestedList {
   int get hashCode => 0;
 }
 
+class DateTimeProcessor implements FieldProcessor<DateTime, String> {
+
+  const DateTimeProcessor();
+
+  DateTime deserialize(String input) {
+    return DateTime.parse(input);
+  }
+
+  String serialize(DateTime value) {
+   return value.toIso8601String();
+  }
+}
+
 @GenSerializer()
 class LeafSerializer extends Serializer<Leaf> with _$LeafSerializer {}
 
-@GenSerializer(fields: const {"dates": const Field(processor: const DateProcessor())})
+@GenSerializer(fields: const {"dates": const Field(processor: const DateTimeProcessor())})
 class NestedListSerializer extends Serializer<NestedList>
     with _$NestedListSerializer {}
 ```
