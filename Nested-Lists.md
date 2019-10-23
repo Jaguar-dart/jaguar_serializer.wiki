@@ -1,6 +1,8 @@
 Jaguar handles nested Lists out-of-the-box.
 
 ```dart
+import 'package:jaguar_serializer/jaguar_serializer.dart';
+
 /// A serialized model used in [NestedList] and [NestedMap]
 class Leaf {
   String color;
@@ -30,22 +32,10 @@ class NestedList {
   int get hashCode => 0;
 }
 
-class DateTimeProcessor implements FieldProcessor<DateTime, String> {
-
-  const DateTimeProcessor();
-
-  DateTime deserialize(String input) {
-    return DateTime.parse(input);
-  }
-
-  String serialize(DateTime value) {
-   return value.toIso8601String();
-  }
-}
-
 @GenSerializer()
 class LeafSerializer extends Serializer<Leaf> with _$LeafSerializer {}
 
+// DateTimeProcessor and other processors located in field_processor.dart
 @GenSerializer(fields: const {"dates": const Field(processor: const DateTimeProcessor())})
 class NestedListSerializer extends Serializer<NestedList>
     with _$NestedListSerializer {}
